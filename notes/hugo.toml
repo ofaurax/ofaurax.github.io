@@ -1,7 +1,10 @@
 baseURL = 'https://ofaurax.github.io/'
-languageCode = 'fr-fr'
+locale = 'fr-fr'
 title = "Notes d'Olivier"
 theme = 'notes'
+
+[security]
+  allowContent = ['! ^text/html$']
 
 # works with .md but doesn't with org-mode
 # enableEmoji = true
